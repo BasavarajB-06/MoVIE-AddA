@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoVIE AddA - Watch TV Shows Online, Watch Movies Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="app">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="logo">MoVIE AddA</div>
+            <div class="nav-right">
+                <span id="user-display" class="hidden"></span>
+                <button id="auth-btn" class="btn btn-primary">Login</button>
+            </div>
+        </nav>
+
+        <!-- Login / Landing View -->
+        <div id="landing-view" class="view active">
+            <div class="hero-bg">
+                <div class="hero-content">
+                    <h1>Unlimited movies, TV shows, and more</h1>
+                    <p>Watch anywhere. Cancel anytime.</p>
+                    <div class="login-box">
+                        <h2>Login</h2>
+                        <form id="login-form">
+                            <div class="input-group signup-only hidden">
+                                <input type="text" id="name" placeholder="Enter your name">
+                            </div>
+                            <div class="input-group signup-only hidden">
+                                <input type="tel" id="mobile" placeholder="Mobile number">
+                            </div>
+                            <div class="input-group">
+                                <input type="email" id="email" placeholder="Email or mobile number" required>
+                            </div>
+                            <div class="input-group">
+                                <input type="password" id="password" placeholder="Password" required>
+                            </div>
+                            <div class="input-group signup-only hidden">
+                                <input type="password" id="confirm-password" placeholder="Re-enter your password">
+                            </div>
+                            <button type="submit" class="btn btn-block btn-primary">Login</button>
+                            <div class="form-footer">
+                                <p id="auth-toggle-text">New to MoVIE AddA? <a href="#" id="signup-link">Sign up
+                                        now</a>.</p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Browse View (Post-Login) -->
+        <div id="browse-view" class="view hidden">
+            <header class="banner">
+                <div class="banner-content">
+                    <h1 class="banner-title">Loading...</h1>
+                    <p class="banner-desc"></p>
+                    <div class="banner-buttons">
+                        <button class="btn btn-light"><i class="icon-play"></i> Play</button>
+                        <button class="btn btn-dark"><i class="icon-info"></i> More Info</button>
+                    </div>
+                </div>
+                <div class="banner-fade-bottom"></div>
+            </header>
+
+            <div class="rows-container">
+                <!-- Rows will be injected here -->
+            </div>
+        </div>
+
+        <!-- Movie Details Modal -->
+        <div id="movie-modal" class="modal hidden">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div class="modal-header">
+                    <img id="modal-poster" src="" alt="Movie Poster">
+                    <div class="modal-info">
+                        <h2 id="modal-title"></h2>
+                        <div class="modal-meta">
+                            <span id="modal-year"></span>
+                            <span id="modal-rating"></span>
+                            <span id="modal-runtime"></span>
+                        </div>
+                        <p id="modal-plot"></p>
+                        <ul id="modal-details-list">
+                            <li><strong>Director:</strong> <span id="modal-director"></span></li>
+                            <li><strong>Actors:</strong> <span id="modal-actors"></span></li>
+                            <li><strong>Genre:</strong> <span id="modal-genre"></span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
